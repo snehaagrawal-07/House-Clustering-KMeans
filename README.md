@@ -36,6 +36,6 @@ What we found:
 - The dataset is from the 1990 census, so the prices are old and not like today's market.
 
 ## Team
-Sneha Deepak Agrawal
-Gargi Naval Joshi
+Sneha Deepak Agrawal,
+Gargi Naval Joshi,
 Manav  Yadav
